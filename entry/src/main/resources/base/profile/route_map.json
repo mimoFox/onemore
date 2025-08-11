@@ -1,0 +1,9 @@
+{
+  "routerMap": [
+    {
+      "name": "AccountPage",
+      "pageSourceFile": "src/main/ets/components/AccountPage.ets",
+      "buildFunction": "AccountPage_Builder"
+    }
+  ]
+}
